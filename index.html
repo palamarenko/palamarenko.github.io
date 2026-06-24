@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iruna: Tarot &amp; Horoscope</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --gold: #c9a84c; --text: #e8e0d0; --text-dim: #8a7e6e; --border: #2a2a3a; }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; min-height: 100vh; line-height: 1.6; }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+    .hero { text-align: center; padding: 80px 0 60px; }
+    .hero-badge { display: inline-block; background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.3); color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 6px 16px; border-radius: 20px; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 300; color: var(--text); margin-bottom: 8px; }
+    .hero h1 span { color: var(--gold); }
+    .hero-subtitle { font-size: 1rem; color: var(--text-dim); margin-bottom: 32px; }
+    .hero-desc { font-size: 1.1rem; color: var(--text-dim); max-width: 560px; margin: 0 auto 48px; line-height: 1.8; }
+    .divider { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 0 auto 60px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 60px; }
+    .feature-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px; }
+    .feature-icon { font-size: 28px; margin-bottom: 14px; }
+    .feature-card h3 { font-size: 0.95rem; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+    .feature-card p { font-size: 0.875rem; color: var(--text-dim); line-height: 1.7; }
+    .section-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--text-dim); text-align: center; margin-bottom: 20px; }
+    .about { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 40px; margin-bottom: 60px; }
+    .about p { color: var(--text-dim); font-size: 0.95rem; line-height: 1.85; }
+    .about p + p { margin-top: 16px; }
+    .privacy { margin-bottom: 60px; }
+    .privacy h2 { font-size: 1.1rem; font-weight: 500; color: var(--text); text-align: center; margin-bottom: 24px; }
+    .privacy-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; }
+    .privacy-card h3 { font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; margin-top: 20px; }
+    .privacy-card h3:first-child { margin-top: 0; }
+    .privacy-card p { font-size: 0.875rem; color: var(--text-dim); line-height: 1.75; }
+    footer { border-top: 1px solid var(--border); padding: 32px 0; text-align: center; }
+    footer p { font-size: 0.8rem; color: var(--text-dim); margin-bottom: 6px; }
+    footer a { color: var(--gold); text-decoration: none; }
+    .glyph { color: var(--gold); font-size: 20px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-badge">✦ Mobile App</div>
+      <h1>Iruna: <span>Tarot &amp; Horoscope</span></h1>
+      <p class="hero-subtitle">Daily guidance powered by AI</p>
+      <p class="hero-desc">Explore the wisdom of the stars and the symbolism of tarot cards. Iruna delivers personalised daily horoscopes, in-depth tarot readings, and AI-generated insights — all in one elegant app.</p>
+    </div>
+    <div class="divider"></div>
+    <p class="section-label">What's inside</p>
+    <div class="features">
+      <div class="feature-card"><div class="feature-icon">🌙</div><h3>Daily Horoscope</h3><p>Receive your personalised daily horoscope based on your zodiac sign — love, career, health and more.</p></div>
+      <div class="feature-card"><div class="feature-icon">🃏</div><h3>Tarot Readings</h3><p>Draw cards from the Major Arcana and receive rich, meaningful interpretations for past, present and future.</p></div>
+      <div class="feature-card"><div class="feature-icon">✦</div><h3>AI-Powered Insights</h3><p>Our AI engine generates unique, context-aware readings so every session feels personal and thoughtful.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔔</div><h3>Daily Reminders</h3><p>Set a daily notification to receive your horoscope right when your day begins — never miss guidance.</p></div>
+    </div>
+    <div class="divider"></div>
+    <p class="section-label">About</p>
+    <div class="about">
+      <p>Iruna is an independent mobile application developed for Android and iOS. The app is designed for anyone curious about astrology and tarot — from beginners exploring their first card spread to enthusiasts seeking daily cosmic guidance.</p>
+      <p>All content is generated dynamically using modern AI models, ensuring that each reading is unique and tailored to the moment. The app is free to use and supported by ads.</p>
+    </div>
+    <div class="divider"></div>
+    <div class="privacy">
+      <h2>Privacy Policy</h2>
+      <div class="privacy-card">
+        <h3>Data We Collect</h3><p>Iruna does not collect or store any personal information beyond what is required to operate the app. We use Google AdMob to display ads, which may collect anonymous device identifiers and usage data in accordance with Google's privacy policy.</p>
+        <h3>Third-Party Services</h3><p>The app uses: Google AdMob (advertising), Firebase Cloud Messaging (push notifications), and the Anthropic Claude API (AI-generated content). Each service operates under its own privacy policy.</p>
+        <h3>Push Notifications</h3><p>If you opt in to daily notifications, your device token is stored securely and used only to deliver your daily horoscope. You can disable notifications at any time in your device settings.</p>
+        <h3>Children's Privacy</h3><p>Iruna is rated 3+ and does not knowingly collect personal information from children under the age of 13.</p>
+        <h3>Contact</h3><p>For privacy-related questions, contact us at <a href="mailto:palamarenko.a.v2@gmail.com" style="color:#c9a84c;">palamarenko.a.v2@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+  <footer><div class="container">
+    <div class="glyph">☽ ✦ ☾</div>
+    <p>© 2024 Palamarenko. All rights reserved.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.iruna.app">Google Play</a> &nbsp;·&nbsp; <a href="mailto:palamarenko.a.v2@gmail.com">Contact</a></p>
+  </div></footer>
+</body>
+</html>
